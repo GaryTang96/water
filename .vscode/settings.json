@@ -1,0 +1,25 @@
+{
+    "files.associations": {
+        "oled_font.h": "c",
+        "dri_buzzer.h": "c",
+        "gd32f10x_gpio.h": "c",
+        "gd32f10x.h": "c",
+        "com_debug.h": "c",
+        "stdint.h": "c",
+        "system_gd32f10x.h": "c",
+        "dri_i2c_eeprom.h": "c",
+        "systick.h": "c",
+        "com_config.h": "c",
+        "main.h": "c",
+        "oled.h": "c",
+        "stdio.h": "c",
+        "dri_sgm58031.h": "c",
+        "com_timer.h": "c",
+        "gd32f10x_eval.h": "c",
+        "sgm58031.h": "c",
+        "string.h": "c",
+        "app_i2c.h": "c",
+        "gd32f10x_usart.h": "c",
+        "gd32f10x_i2c.h": "c"
+    }
+}
